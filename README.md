@@ -1,2 +1,2 @@
 # Typhoon
-A lightweight, CLI-based password generation and analyzer program
+A lightweight, CLI-based password generation and analysis tool
